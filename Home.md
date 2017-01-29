@@ -6,6 +6,10 @@ Implementing ``MeasureIt`` accomplished at least a couple of goals that I wanted
 1. To perform diagnostics under several application architectures, and
 1. For at least two different [dependency injection](http://en.wikipedia.org/wiki/Dependency_injection) containers.
 
+## Basic requirements
+
+``MeasureIt`` does require that you have at least access to extend a library of code, if not the code itself. This is because it utilizes an invasive [Attribute](http://msdn.microsoft.com/en-us/library/system.attribute.aspx) mechanism in order to append interception capability on your library(ies).
+
 ## Dependency injection
 
 Let me first start by explaining the motivation for dependency injection. For the simplest of applications, you likely will never need or want performance monitoring. However, as the complexity increases, so do the requirements for dependency injection, as well as diagnostic tooling. This is where ``MeasureIt`` enters the picture.
