@@ -76,3 +76,5 @@ Container.EnableMeasurements<IRuntimeInstrumentationDiscoveryService
     , InstrumentationDiscoveryOptions
     , MeasurementInterceptor>();
 ```
+
+With this, now your container will be configured with the necessary resources to support measuring performance.
