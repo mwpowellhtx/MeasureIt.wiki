@@ -23,7 +23,7 @@ There are several things that you can do once you adopt this library. We will di
 
 You have a couple different choices available to you from which to decide, depending on how specific you want to be when enabling measurements.
 
-The first choice assumes ``InstrumentationDiscoveryOptions`` and ``MeasurementInterceptor`` as default options and interceptor. For most runtime usage you will want the ``IRuntimeInstrumentationDiscoveryService`` and ``RuntimeInstrumentationDiscoveryService``, but there may be times when you also want the ``IInstallerInstrumentationDiscoveryService`` and ``InstallerInstrumentationDiscoveryService``.
+The first choice assumes ``InstrumentationDiscoveryOptions`` and ``MeasurementInterceptor`` as default options and interceptor. For most runtime usage you will want the ``IRuntimeInstrumentationDiscoveryService`` and ``RuntimeInstrumentationDiscoveryService``, but there may be times when you also want the ``IInstallerInstrumentationDiscoveryService`` and ``InstallerInstrumentationDiscoveryService``. You may provide an options factory as necessary, the default for which simply creates a new default instance.
 
 ```C#
 public static IWindsorContainer EnableMeasurements<TInterface, TService>(
@@ -41,7 +41,7 @@ public static IWindsorContainer EnableMeasurements<TInterface, TService, TOption
     , Func<TOptions> createOptions = null)
     where TInterface : class, IRuntimeInstrumentationDiscoveryService
     where TService : class, TInterface
-    where TOptions : class, IInstrumentationDiscoveryOptions, new()
+    where TOptions : class, IInstrumentationDiscoveryOptions, new();
 ```
 
 Last but not least, you may also specify the ``TInterceptor``.
@@ -53,5 +53,26 @@ public static IWindsorContainer EnableMeasurements<TInterface, TService, TOption
     where TInterface : class, IRuntimeInstrumentationDiscoveryService
     where TService : class, TInterface
     where TOptions : class, IInstrumentationDiscoveryOptions, new()
-    where TInterceptor : class, IMeasurementInterceptor
+    where TInterceptor : class, IMeasurementInterceptor;
+```
+
+Example:
+
+```C#
+IWindsorContainer Container { get; }
+```
+
+That you have initialized:
+
+```C#
+Container = new WindsorContainer();
+```
+
+Now you want to enable measurements:
+
+```C#
+Container.EnableMeasurements<IRuntimeInstrumentationDiscoveryService
+    , RuntimeInstrumentationDiscoveryService
+    , InstrumentationDiscoveryOptions
+    , MeasurementInterceptor>();
 ```
