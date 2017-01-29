@@ -19,7 +19,7 @@ Composition of your measurement scenarios always hinges on having configured you
 
 ## Architectural performance monitoring
 
-Support for several common architectures is provided.
+Support for several common architectural patterns is provided.
 
 1. Ad-hoc instrumentation
 1. "Service" oriented
