@@ -1,2 +1,2 @@
-[Home](/Home)
+[MeasureIt Wiki](/Home)
 * [Ad-Hoc Instrumentation](/AdHocInstrumentation)
