@@ -18,6 +18,8 @@ public void YourMethod()
 
 In this case, the category is identified by the ``DefaultPerformanceCounterCategoryAdapter`` category adapter and we would like to measure using the ``TotalMemberAccessesPerformanceCounterAdapter`` counter adapter.
 
+Feel free to explore the options of the [MeasurePerformanceAttribute](/mwpowellhtx/MeasureIt/wiki/MeasurePerformanceAttribute) at your convenience.
+
 ## NuGet Packages
 
 Reference either ``MeasureIt.Castle.Windsor`` or ``MeasureIt.Autofac`` when you want ad-hoc instrumentation.
