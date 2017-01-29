@@ -1,6 +1,6 @@
 # Welcome to the ``MeasureIt`` wiki!
 
-Implementing ``MeasureIt`` accomplishing at least a couple of goals.
+Implementing ``MeasureIt`` accomplished at least a couple of goals that I wanted.
 
 1. To enable Windows diagnostic performance measurements from within your application,
 1. To perform diagnostics under several application architectures, and
