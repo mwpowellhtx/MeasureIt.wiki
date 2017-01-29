@@ -79,7 +79,7 @@ Container.EnableMeasurements<IRuntimeInstrumentationDiscoveryService
 
 With this, now your container will be configured with the necessary resources to support measuring performance.
 
-# Now connect your ``ComponentRegistration<T>``
+## Now connect your ``ComponentRegistration<T>``
 
 Once you have enabled measurements, then you need to instruct your container to connect the dots with your component registrations.
 
