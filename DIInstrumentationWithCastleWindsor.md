@@ -115,3 +115,26 @@ Remember to pass this registration allong to your ``IWindsorContainer`` instance
 ```C#
 Container.Add(serviceReg);
 ```
+
+## Measure instances during activation
+
+Most container support an activation phase during which instances are created, and *Castle Windsor* is no exception. There may be circumstances where you want to measure a container provided instance during the container provision activation phase.
+
+```C#
+public static T MeasureInstance<T, TInterceptor>
+    this IWindsorContainer container
+    , T obj, Func<ProxyGenerationOptions> createGeneratorOptions = null)
+    where T : class
+    where TInterceptor : class, IMeasurementInterceptor;
+```
+
+Or the version that assumes you want the ``MeasurementInterceptor``.
+
+```C#
+public static T MeasureInstance<T>
+    this IWindsorContainer container
+    , T obj, Func<ProxyGenerationOptions> createGeneratorOptions = null)
+    where T : class;
+```
+
+In either case, you will have your base object and reference to your *container*. Invoke this method in order to install the appropriate measurement interceptor.
