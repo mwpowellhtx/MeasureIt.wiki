@@ -18,3 +18,40 @@ The fundamentals are the same as with [ad-hoc instrumentation](mwpowellhtx/Measu
 </table>
 
 There are several things that you can do once you adopt this library. We will discuss each one briefly.
+
+## Enabling the measurements
+
+You have a couple different choices available to you from which to decide, depending on how specific you want to be when enabling measurements.
+
+The first choice assumes ``InstrumentationDiscoveryOptions`` and ``MeasurementInterceptor`` as default options and interceptor. For most runtime usage you will want the ``IRuntimeInstrumentationDiscoveryService`` and ``RuntimeInstrumentationDiscoveryService``, but there may be times when you also want the ``IInstallerInstrumentationDiscoveryService`` and ``InstallerInstrumentationDiscoveryService``.
+
+```C#
+public static IWindsorContainer EnableMeasurements<TInterface, TService>(
+    this IWindsorContainer container
+    , Func<InstrumentationDiscoveryOptions> createOptions = null)
+    where TInterface : class, IRuntimeInstrumentationDiscoveryService
+    where TService : class, TInterface;
+```
+
+This version allows you to also specify the ``TOptions``.
+
+```C#
+public static IWindsorContainer EnableMeasurements<TInterface, TService, TOptions>(
+    this IWindsorContainer container
+    , Func<TOptions> createOptions = null)
+    where TInterface : class, IRuntimeInstrumentationDiscoveryService
+    where TService : class, TInterface
+    where TOptions : class, IInstrumentationDiscoveryOptions, new()
+```
+
+Last but not least, you may also specify the ``TInterceptor``.
+
+```C#
+public static IWindsorContainer EnableMeasurements<TInterface, TService, TOptions, TInterceptor>(
+    this IWindsorContainer container
+    , Func<TOptions> createOptions = null)
+    where TInterface : class, IRuntimeInstrumentationDiscoveryService
+    where TService : class, TInterface
+    where TOptions : class, IInstrumentationDiscoveryOptions, new()
+    where TInterceptor : class, IMeasurementInterceptor
+```
