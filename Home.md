@@ -21,7 +21,7 @@ Composition of your measurement scenarios always hinges on having configured you
 
 Support for several common architectural patterns is provided.
 
-1. [Ad-hoc instrumentation](/AdHocInstrumentation)
+1. [Ad-hoc instrumentation](/mwpowellhtx/MeasureIt/wiki/AdHocInstrumentation)
 1. "Service" oriented
 1. [OWIN](http://owin.org/) enabled [ASP.NET Web API] (http://www.asp.net/web-api)
 1. [ASP.NET MVC] (http://www.asp.net/mvc)
