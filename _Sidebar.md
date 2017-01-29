@@ -1,2 +1,2 @@
 [MeasureIt Wiki](/Home)
-* [Ad-Hoc Instrumentation](/AdHocInstrumentation)
+* [Ad-Hoc Instrumentation](/mwpowellhtx/MeasureIt/wiki/AdHocInstrumentation)
