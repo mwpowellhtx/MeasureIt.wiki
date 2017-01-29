@@ -56,7 +56,7 @@ And starting from an instance.
 var myObj = new MyObject();
 ```
 
-Then you need a measurement provider. This assumes that you have prepared a ``IRuntimeInstrumentationDiscoveryService`` and ``IInstrumentationDiscoveryOptions`` instances. Under dependency injection scenarios, these should be connected for you. But under ad-hoc conditions, that preparation is up to you.
+Then you need a measurement provider. This assumes that you have prepared a ``IRuntimeInstrumentationDiscoveryService`` and ``IInstrumentationDiscoveryOptions`` instances. Depending on the circumstance, you may want to use the ``IInstallerInstrumentationDiscoveryService`` instead to also install and/or uninstall the your categories. Under dependency injection scenarios, these should be connected for you. But under ad-hoc conditions, that preparation is up to you.
 
 ```C#
 var measurementProvider = new InterceptionMeasurementProvider(
