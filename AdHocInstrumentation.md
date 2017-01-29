@@ -4,7 +4,7 @@ For simple applications, then this is probably sufficient for you.
 
 ## NuGet packages
 
-Reference either ``MeasureIt.Castle.Interception`` when you want ad-hoc instrumentation.
+Reference ``MeasureIt.Castle.Interception`` when you want ad-hoc instrumentation.
 
 <table>
   <tr>
