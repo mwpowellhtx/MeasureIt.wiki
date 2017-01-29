@@ -2,7 +2,7 @@
 
 Implementing ``MeasureIt`` accomplishing at least a couple of goals.
 
-1. To enable Windows diagnostic performance measurements of your code,
+1. To enable Windows diagnostic performance measurements from within your application,
 1. To perform diagnostics under several application architectures, and
 1. For at least two different [dependency injection](http://en.wikipedia.org/wiki/Dependency_injection) containers.
 
