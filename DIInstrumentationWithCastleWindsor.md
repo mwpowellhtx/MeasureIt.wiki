@@ -138,3 +138,21 @@ public static T MeasureInstance<T>
 ```
 
 In either case, you will have your base object and reference to your *container*. Invoke this method in order to install the appropriate measurement interceptor.
+
+Example:
+
+```C#
+var service = Container.Resolve<MyService>();
+```
+
+And now connect the measurement with the service.
+
+```C#
+service = service.MeasureInstance();
+```
+
+Or with more specificity if you prefer:
+
+```C#
+service = service.MeasureInstance<MyService, MeasurementInterceptor>();
+```
