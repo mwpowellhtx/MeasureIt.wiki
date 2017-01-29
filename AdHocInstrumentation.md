@@ -12,10 +12,10 @@ Reference either ``MeasureIt.Castle.Interception`` when you want ad-hoc instrume
     <th>References</th>
   </tr>
   <tr>
-    <td valign="top"><pre>MeasureIt.Castle.Interception</pre></td>
-    <td><pre>MeasureIt.Core<br/>Castle.Core</pre></pre></td>
+    <td valign="top"><pre><a href="http://www.nuget.org/packages/MeasureIt.Castle.Interception">MeasureIt.Castle.Interception</a></pre></td>
+    <td><pre><a href="http://www.nuget.org/packages/MeasureIt.Core">MeasureIt</a><br/><a href="http://www.nuget.org/packages/Castle.Core">Castle.Core</a></pre></pre></td>
   </tr>
-  <tr><td><pre>MeasureIt.Core</pre></td><td/></tr>
+  <tr><td><pre><a href="http://www.nuget.org/packages/MeasureIt.Core">MeasureIt.Core</a></pre></td><td/></tr>
 </table>
 
 ## Decorate your classes
