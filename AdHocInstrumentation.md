@@ -43,7 +43,17 @@ Any class object will do.
 ```C#
 class MyObject()
 {
+    [MeasurePerformance(...)]
+    public void MyMeasuredCall()
+    {
+    }
 }
+```
+
+And starting from an instance.
+
+```C#
+var myObj = new MyObject();
 ```
 
 Then you need a measurement provider. This assumes that you have prepared a ``IRuntimeInstrumentationDiscoveryService`` and ``IInstrumentationDiscoveryOptions`` instances. Under dependency injection scenarios, these should be connected for you. But under ad-hoc conditions, that preparation is up to you.
@@ -52,10 +62,9 @@ Then you need a measurement provider. This assumes that you have prepared a ``IR
 var measurementProvider = new InterceptionMeasurementProvider(discoveryOptions, discoveryService);
 ```
 
-Now create your instance and connect measurement to it via the provider.
+Now connect measurement to the instance and call the measured method.
 
 ```C#
-var myObj = new MyObject();
 var wiredObj = myObj.MeasureInstance(measurementProvider);
 wiredObj.MyMeasuredCall();
 ```
