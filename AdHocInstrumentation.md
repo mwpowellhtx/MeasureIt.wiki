@@ -59,7 +59,8 @@ var myObj = new MyObject();
 Then you need a measurement provider. This assumes that you have prepared a ``IRuntimeInstrumentationDiscoveryService`` and ``IInstrumentationDiscoveryOptions`` instances. Under dependency injection scenarios, these should be connected for you. But under ad-hoc conditions, that preparation is up to you.
 
 ```C#
-var measurementProvider = new InterceptionMeasurementProvider(discoveryOptions, discoveryService);
+var measurementProvider = new InterceptionMeasurementProvider(
+    discoveryOptions, discoveryService);
 ```
 
 Now connect measurement to the instance and call the measured method.
