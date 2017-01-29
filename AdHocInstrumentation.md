@@ -2,6 +2,22 @@
 
 For simple applications, then this is probably sufficient for you.
 
+## NuGet packages
+
+Reference either ``MeasureIt.Castle.Interception`` when you want ad-hoc instrumentation.
+
+<table>
+  <tr>
+    <th>Package</th>
+    <th>References</th>
+  </tr>
+  <tr>
+    <td valign="top"><pre>MeasureIt.Castle.Interception</pre></td>
+    <td><pre>MeasureIt.Core<br/>Castle.Core</pre></pre></td>
+  </tr>
+  <tr><td><pre>MeasureIt.Core</pre></td><td/></tr>
+</table>
+
 ## Decorate your classes
 
 Decorate your methods as such. Parameters are fine, as well as asynchronous methods.
@@ -20,13 +36,28 @@ In this case, the category is identified by the ``DefaultPerformanceCounterCateg
 
 Feel free to explore the options of the [MeasurePerformanceAttribute](/mwpowellhtx/MeasureIt/wiki/MeasurePerformanceAttribute) at your convenience.
 
-## NuGet Packages
+## Wire up the object to be measured
 
-Reference either ``MeasureIt.Castle.Windsor`` or ``MeasureIt.Autofac`` when you want ad-hoc instrumentation.
+Any class object will do.
 
-| Package | References |
-| --- | --- |
-| ``MeasureIt.Castle.Windsor`` | <ul><li>``Castle.Windsor``</li><li>``MeasureIt.Castle.Interception``</li></ul> |
-| ``MeasureIt.Autofac`` | <ul><li>``MeasureIt.Castle.Interception``</li><li>``Autofac.Extras.DynamicProxy``</li></ul> |
-| ``MeasureIt.Castle.Interception`` | <ul><li>``MeasureIt.Core``</li></ul> |
-| ``MeasureIt.Core`` | |
+```C#
+class MyObject()
+{
+}
+```
+
+Then you need a measurement provider. This assumes that you have prepared a ``IRuntimeInstrumentationDiscoveryService`` and ``IInstrumentationDiscoveryOptions`` instances. Under dependency injection scenarios, these should be connected for you. But under ad-hoc conditions, that preparation is up to you.
+
+```C#
+var measurementProvider = new InterceptionMeasurementProvider(discoveryOptions, discoveryService);
+```
+
+Now create your instance and connect measurement to it via the provider.
+
+```C#
+var myObj = new MyObject();
+var wiredObj = myObj.MeasureInstance(measurementProvider);
+wiredObj.MyMeasuredCall();
+```
+
+Happy measuring! Cheers!
