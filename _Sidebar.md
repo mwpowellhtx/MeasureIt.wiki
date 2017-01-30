@@ -4,4 +4,4 @@
     * [MeasurePerformenceAttribute](/mwpowellhtx/MeasureIt/wiki/MeasurePerformanceAttribute)
 * Dependency injected instrumentation
   * [Dependency injected instrumentation with Castle Windsor](/mwpowellhtx/MeasureIt/wiki/DIInstrumentationWithCastleWindsor)
-  * [Dependency injected instrumentation with Castle Windsor](/mwpowellhtx/MeasureIt/wiki/DIInstrumentationWithAutofac)
+  * [Dependency injected instrumentation with Autofac](/mwpowellhtx/MeasureIt/wiki/DIInstrumentationWithAutofac)
