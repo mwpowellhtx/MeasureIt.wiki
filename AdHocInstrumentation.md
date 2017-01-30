@@ -66,7 +66,7 @@ var measurementProvider = new InterceptionMeasurementProvider(
 Now connect measurement to the instance and call the measured method.
 
 ```C#
-var wiredObj = myObj.MeasureInstance(measurementProvider);
+var wiredObj = myObj.MeasureSingleInstance(measurementProvider);
 wiredObj.MyMeasuredCall();
 ```
 
