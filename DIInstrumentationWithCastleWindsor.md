@@ -122,7 +122,7 @@ Container.Add(serviceReg);
 
 ## Measure instances during activation
 
-Most container support an activation phase during which instances are created, and *Castle Windsor* is no exception. There may be circumstances where you want to measure a container provided instance during the container provision activation phase.
+Most containers support an activation phase during which instances are created, and *Castle Windsor* is no exception. There may be circumstances where you want to measure a container provided instance during the container provision activation phase.
 
 ```C#
 public static T MeasureInstance<T, TInterceptor>
