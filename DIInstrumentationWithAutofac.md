@@ -55,7 +55,7 @@ public static ContainerBuilder EnableMeasurements<TInterface, TService, TOptions
     , Func<TOptions> createOptions = null)
     where TInterface : class, IRuntimeInstrumentationDiscoveryService
     where TService : class, TInterface
-    where TOptions : class, IInstrumentationDiscoveryOptions, new()'
+    where TOptions : class, IInstrumentationDiscoveryOptions, new();
 ```
 
 Last but not least, you may also specify the ``TInterceptor``.
