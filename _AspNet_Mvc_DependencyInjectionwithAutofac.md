@@ -44,9 +44,9 @@ We have made an effort to provide a filter whose inputs are consistent with [ad-
 
 ```C#
 [PerformanceMeasurementFilter(
-    typeof(MyPerformanceCounterCategoryAdapter)
-    , typeof(AverageTimePerformanceCounterAdapter)
-    , typeof(TotalMemberAccessesPerformanceCounterAdapter)
+    categoryType: typeof(MyPerformanceCounterCategoryAdapter)
+    , adapterType: typeof(AverageTimePerformanceCounterAdapter)
+    , otherAdapterTypes: new[] {typeof(TotalMemberAccessesPerformanceCounterAdapter)}
     , PublishCounters = true, PublishEvent = true, ThrowPublishErrors = true
     , Boundary = new[] {BeginAction, EndAction}
 )]
