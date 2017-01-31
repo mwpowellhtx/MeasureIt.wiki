@@ -64,7 +64,7 @@ Synchronous as well as asynchronous methods are also supported.
 
 ## Wire up your measurement filters
 
-Feel free to review the Global.asax.cs example, which is beyond the immediate scope of this documentation. You have to still do all the normal things you would do connecting your filters, routes, bundles, and so on. Additionally, some specific *Autofac* things:
+Feel free to review the [Global.asax.cs](/mwpowellhtx/MeasureIt/blob/master/src/MeasureIt.AspNet.Mvc.Autofac.Website/Global.asax.cs) example, which is beyond the immediate scope of this documentation. You have to still do all the normal things you would do connecting your filters, routes, bundles, and so on. Additionally, some specific *Autofac* things:
 
 Starting from the ``ContainerBuilder``.
 
