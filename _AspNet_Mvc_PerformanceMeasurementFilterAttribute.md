@@ -1,0 +1,3 @@
+## ``MeasureIt.Web.Mvc.Filters.PerformanceMeasurementFilterAttribute``
+
+TODO: fill in the details...
