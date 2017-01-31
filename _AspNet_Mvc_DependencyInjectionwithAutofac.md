@@ -12,14 +12,14 @@ Exposing performance measurement into ASP.NET MVC via Autofac is just a bit diff
     <th>References</th>
   </tr>
   <tr valign="top">
-    <td><pre><a href="http://www.nuget.org/packages/MeasureIt.Web.Mvc.Autofac">MeasureIt.Web.Mvc.Autofac</a></pre></td>
+    <td><pre><a href="http://www.nuget.org/packages/MeasureIt.AspNet.Mvc.Autofac">MeasureIt.AspNet.Mvc.Autofac</a></pre></td>
     <td><pre><a href="http://www.nuget.org/packages/Microsoft.AspNet.Mvc">Microsoft.AspNet.Mvc</a>
 <a href="http://www.nuget.org/packages/Autofac">Autofac</a>
 <a href="http://www.nuget.org/packages/Kingdom.AspNet.Mvc.Core">Kingdom.AspNet.Mvc.Core</a>
 <a href="http://www.nuget.org/packages/MeasureIt.AspNet.Mvc.Core">MeasureIt.AspNet.Mvc.Core</a></pre></td>
   </tr>
   <tr valign="top">
-    <td><pre><a href="http://www.nuget.org/packages/MeasureIt.Web.Mvc.Core">MeasureIt.Web.Mvc.Core</a></pre></td>
+    <td><pre><a href="http://www.nuget.org/packages/MeasureIt.AspNet.Mvc.Core">MeasureIt.AspNet.Mvc.Core</a></pre></td>
     <td><pre><a href="http://www.nuget.org/packages/Microsoft.AspNet.Mvc">Microsoft.AspNet.Mvc</a>
 <a href="http://www.nuget.org/packages/Kingdom.AspNet.Mvc.Core">Kingdom.AspNet.Mvc.Core</a>
 <a href="http://www.nuget.org/packages/MeasureIt.Core">MeasureIt.Core</a></pre></td>
