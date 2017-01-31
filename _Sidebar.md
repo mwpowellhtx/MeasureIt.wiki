@@ -6,6 +6,6 @@
   * [Dependency injected instrumentation with Autofac](/mwpowellhtx/MeasureIt/wiki/DIInstrumentationWithAutofac)
 * ASP.NET
   * Web API
-    * [PerformanceMeasurementFilterAttribute](/mwpowell/MeasureIt/wiki/AspNet/WebApi/PerformanceMeasurementFilterAttribute)
+    * [PerformanceMeasurementFilterAttribute](/mwpowellhtx/MeasureIt/wiki/AspNet/WebApi/PerformanceMeasurementFilterAttribute)
   * MVC
-    * [PerformanceMeasurementFilterAttribute](/mwpowell/MeasureIt/wiki/AspNet/Mvc/PerformanceMeasurementFilterAttribute)
+    * [PerformanceMeasurementFilterAttribute](/mwpowellhtx/MeasureIt/wiki/AspNet/Mvc/PerformanceMeasurementFilterAttribute)
