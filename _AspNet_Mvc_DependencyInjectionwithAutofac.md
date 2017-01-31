@@ -79,7 +79,7 @@ Builder = new ContainerBuilder();
 Register the required services with the container.
 
 ```C#
-builder.RegisterRequiredServices<AutofacDependencyResolver>();
+Builder.RegisterRequiredServices<AutofacDependencyResolver>();
 ```
 
 You may get more specific with that if you care to. However, the default ``TInvoker`` is the ``AutofacControllerActionInvoker``, which we provide for you.
@@ -100,7 +100,7 @@ Builder.RegisterControllers(new [] {typeof(HomeController).Assembly}).InjectActi
 Now the most important step to instrumentation is to wire up the required discovery services and options.
 
 ```C#
-builder.EnableMvcMeasurements<
+Builder.EnableMvcMeasurements<
     IMvcActionInstrumentationDiscoveryService
     , MvcActionInstrumentationDiscoveryService>()
 ;
