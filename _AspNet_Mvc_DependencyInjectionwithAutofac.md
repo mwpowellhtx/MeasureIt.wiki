@@ -1,6 +1,6 @@
 # Background and ASP.NET migration paths
 
-I have decided to support through ASP.NET MVC 5 at the moment. I am looking forward to the v.Next Core re-factoring. I think that's ASP.NET MVC 6, but I could be wrong. The team working on the whole Core re-factoring has been working and the effort just looks like a mess of confusion right now. Until it is released and the dust has settled a bit, I can't stop for that.
+See [ASP.NET migration path](/mwpowellhtx/MeasureIt/wiki/_AspNet_MigrationPath) for further details.
 
 # Dependency Injection with Autofac
 
