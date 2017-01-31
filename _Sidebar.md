@@ -9,3 +9,5 @@
     * [PerformanceMeasurementFilterAttribute](/mwpowellhtx/MeasureIt/wiki/AspNet/WebApi/PerformanceMeasurementFilterAttribute)
   * MVC
     * [PerformanceMeasurementFilterAttribute](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_PerformanceMeasurementFilterAttribute)
+    * [Dependency Injection with Castle Windsor](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_DependencyInjectionwithCastleWindsor)
+    * [Dependency Injection with Autofac](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_DependencyInjectionwithAutofac)
