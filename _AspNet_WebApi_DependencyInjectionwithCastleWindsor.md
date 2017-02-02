@@ -54,11 +54,9 @@ Synchronous as well as asynchronous methods are also supported.
 
 ## Wire up your measurement filters
 
-Feel free to review the [Global.asax.cs](/mwpowellhtx/MeasureIt/blob/master/src/MeasureIt.AspNet.Mvc.Castle.Windsor.Website/Global.asax.cs) example, which is beyond the immediate scope of this documentation. Whether you run with a self-hosted server, you have to still do all the normal things you would do connecting your filters, routes, bundles, and so on. Additionally, some specific *Castle Windsor* things:
+Feel free to review the [MeasuredStartupFixture.cs](/mwpowellhtx/MeasureIt/blob/master/src/MeasureIt.Web.Http.Castle.Windsor.Tests/MeasuredStartupFixture.cs) example, which is beyond the immediate scope of this documentation. Whether you run with a self-hosted server, you have to still do all the normal things you would do connecting your filters, routes, bundles, and so on. Additionally, some specific *Castle Windsor* things.
 
-With Web API you generally require an [``HttpConfiguration``](http://msdn.microsoft.com/en-us/library/system.web.http.httpconfiguration.aspx). I've cooked up a couple of self-hosted examples (see: [Castle Windsor self-hosted unit tests](/mwpowellhtx/MeasureIt/tree/master/src/MeasureIt.Web.Http.Castle.Windsor.Tests).
-
-Starting from the ``IWindsorContainer``.
+With Web API you generally require an [``HttpConfiguration``](http://msdn.microsoft.com/en-us/library/system.web.http.httpconfiguration.aspx). Starting from the ``IWindsorContainer``:
 
 ```C#
 IWindsorContainer Container { get; }
