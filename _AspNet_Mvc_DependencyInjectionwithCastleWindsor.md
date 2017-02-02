@@ -73,7 +73,7 @@ IWindsorContainer Container { get; }
 ```
 
 ```C#
-Container new WindsorContainer();
+Container = new WindsorContainer();
 ```
 
 There are several things going on with this chain of extension methods.
