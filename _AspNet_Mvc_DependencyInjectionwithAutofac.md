@@ -4,7 +4,7 @@ See [ASP.NET migration path](/mwpowellhtx/MeasureIt/wiki/_AspNet_MigrationPath) 
 
 # Dependency Injection with Autofac
 
-Exposing performance measurement into ASP.NET MVC via Autofac is just a bit different than with [Castle Windsor](http://www.castleproject.org/projects/windsor/).
+Exposing performance measurement into ASP.NET MVC via [Autofac](http://autofac.org/) is just a bit different than with [Castle Windsor](http://www.castleproject.org/projects/windsor/).
 
 <table>
   <tr>
