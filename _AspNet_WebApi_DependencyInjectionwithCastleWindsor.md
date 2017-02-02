@@ -156,4 +156,4 @@ Install<IInstallerInstrumentationDiscoveryService>();
 Install<IHttpActionInstrumentationDiscoveryService>();
 ```
 
-And that's it. Happy measuring!
+And that's it. Feel free to run the unit tests for yourself to see how it works. Happy measuring!
