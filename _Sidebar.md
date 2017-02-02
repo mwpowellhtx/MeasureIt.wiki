@@ -7,6 +7,8 @@
 * ASP.NET
   * Web API
     * [PerformanceMeasurementFilterAttribute](/mwpowellhtx/MeasureIt/wiki/AspNet/WebApi/PerformanceMeasurementFilterAttribute)
+    * [Dependency Injection with Castle Windsor](/mwpowellhtx/MeasureIt/wiki/_AspNet_WebApi_DependencyInjectionwithCastleWindsor)
+    * [Dependency Injection with Autofac](/mwpowellhtx/MeasureIt/wiki/_AspNet_WebApi_DependencyInjectionwithAutofac)
   * MVC
     * [PerformanceMeasurementFilterAttribute](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_PerformanceMeasurementFilterAttribute)
     * [Dependency Injection with Castle Windsor](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_DependencyInjectionwithCastleWindsor)
