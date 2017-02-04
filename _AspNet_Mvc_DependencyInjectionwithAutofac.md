@@ -87,7 +87,7 @@ public static ContainerBuilder EnableMvcMeasurements<TInterface, TService>(
     , Action<InstrumentationDiscoveryOptions> optionsActivated = null)
     where TInterface : class, IMvcActionInstrumentationDiscoveryService
     where TService : class, TInterface;
-``
+```
 
 ```C#
 public static ContainerBuilder EnableMvcMeasurements<TInterface, TService, TOptions>(
