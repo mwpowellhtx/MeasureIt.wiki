@@ -12,5 +12,6 @@
     * [Dependency Injection with Autofac](/mwpowellhtx/MeasureIt/wiki/_AspNet_WebApi_DependencyInjectionwithAutofac)
   * MVC
     * [PerformanceMeasurementFilterAttribute](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_PerformanceMeasurementFilterAttribute)
+    *  [Decorating Your Controllers](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_DecoratingYourControllers)
     * [Dependency Injection with Castle Windsor](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_DependencyInjectionwithCastleWindsor)
     * [Dependency Injection with Autofac](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_DependencyInjectionwithAutofac)
