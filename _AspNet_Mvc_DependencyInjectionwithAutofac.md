@@ -32,7 +32,7 @@ Exposing performance measurement into ASP.NET MVC via [Autofac](http://autofac.o
 
 ## Decorate your classes
 
-See [Decorating Your Controllers in Web API](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_DecoratingYourControllers).
+See [Decorating Your Controllers in ASP.NET MVC](/mwpowellhtx/MeasureIt/wiki/_AspNet_Mvc_DecoratingYourControllers).
 
 ## Wire up your measurement filters
 
