@@ -32,7 +32,7 @@ Support for several common architectural patterns is provided.
 
 Future efforts may include adopting the re-factored so-called *vNext* web frameworks. I believe this has been dubbed [ASP.NET Core] (http://www.asp.net/core), but I could be wrong about that. As far as this author can determine, the back story of this re-factor has been troubled, at best, to say the least, but this is neither here nor there as far as diagnostic measurement is concerned, except as a forward thinking trajectory.
 
-As far as versioning goes, I believe that puts dependencies in the ``MVC`` realm at ``5.x``, with forward compatibility likely in the ``6.0`` range. However, for now, I am letting the dust settle a bit from the re-factor effort before I adopt it.
+As far as versioning goes, I believe that puts dependencies in the ``ASP.NET``, ``Web API``, and ``MVC`` realms at ``5.x``, with forward compatibility likely in the ``6.0`` range. However, for now, I am letting the dust settle a bit from the re-factor effort before I adopt it.
 
 ## Unit and integration testing
 
