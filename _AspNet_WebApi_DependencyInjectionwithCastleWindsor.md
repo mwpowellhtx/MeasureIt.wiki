@@ -1,6 +1,6 @@
 # Background and ASP.NET migration paths
 
-See [ASP.NET migration path](/mwpowellhtx/MeasureIt/wiki/_AspNet_MigrationPath) for further details. I should think that the Web API migration path is similar, if not the same, as that of the MVC migration path; but I could be wrong about that.
+See [ASP.NET migration path](/mwpowellhtx/MeasureIt/wiki/_AspNet_MigrationPath) for further details.
 
 # Dependency Injection with Castle Windsor
 
