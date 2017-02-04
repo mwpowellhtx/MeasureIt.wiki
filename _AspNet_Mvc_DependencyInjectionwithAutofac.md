@@ -87,7 +87,9 @@ public static ContainerBuilder EnableMvcMeasurements<TInterface, TService>(
     , Action<InstrumentationDiscoveryOptions> optionsActivated = null)
     where TInterface : class, IMvcActionInstrumentationDiscoveryService
     where TService : class, TInterface;
+``
 
+```C#
 public static ContainerBuilder EnableMvcMeasurements<TInterface, TService, TOptions>(
     this ContainerBuilder builder
     , Func<TOptions> createOptions = null
@@ -95,7 +97,9 @@ public static ContainerBuilder EnableMvcMeasurements<TInterface, TService, TOpti
     where TInterface : class, IMvcActionInstrumentationDiscoveryService
     where TService : class, TInterface
     where TOptions : class, IInstrumentationDiscoveryOptions, new();
+```
 
+```C#
 public static ContainerBuilder EnableMvcMeasurements<TInterface, TService, TOptions, TProvider>(
     this ContainerBuilder builder
     , Func<TOptions> createOptions = null
