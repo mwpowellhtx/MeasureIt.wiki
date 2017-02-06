@@ -34,3 +34,5 @@ Boundary | ``MeasureIt.Discovery.MeasurementBoundary[]`` | ``new MeasurementBoun
 ### Remarks
 
 Multiple performance measurements may decorate a single method. Additionally, performance measurements found in derived classes overshadow those found in base classes.
+
+``MeasurementBoundary`` is a key difference between the *ASP.NET MVC* measurements and the [*ad-hoc*](/mwpowellhtx/MeasureIt/wiki/MeasurePerformanceAttribute) and [*ASP.NET Web API*](/mwpowellhtx/MeasureIt/wiki/_AspNet_WebApi_PerformanceMeasurementFilterAttribute). We allow boundaries to be specified around begin/end and/or action/result.
