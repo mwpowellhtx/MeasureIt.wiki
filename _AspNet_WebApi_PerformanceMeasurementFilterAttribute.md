@@ -1,6 +1,6 @@
 ## ``MeasureIt.PerformanceMeasurementFilterAttribute``
 
-The [``PerformanceMeasurementFilterAttrbute``](/mwpowellhtx/MeasureIt/blob/HEAD/src/MeasureIt.Web.Http.Core/Web/Http/Filters/PerformanceMeasurementFilterAttribute.cs) exposes several constructor parameters as well as properties.
+The [``PerformanceMeasurementFilterAttribute``](/mwpowellhtx/MeasureIt/blob/HEAD/src/MeasureIt.Web.Http.Core/Web/Http/Filters/PerformanceMeasurementFilterAttribute.cs) exposes several constructor parameters as well as properties.
 
 ### Attribute usage
 
