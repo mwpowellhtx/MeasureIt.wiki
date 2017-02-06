@@ -33,4 +33,4 @@ SampleRate | ``System.Double`` | ``1.0`` |
 
 ### Remarks
 
-Multiple performance measurements may decorate a single method. Additionally, the measurement discovery agent should overshadow discovered decorations found in the same performance counter category adapter.
+Multiple performance measurements may decorate a single method. Additionally, performance measurements found in derived classes overshadow those found in base classes.
