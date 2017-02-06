@@ -24,7 +24,7 @@ otherAdapterTypes | ``System.Type[]`` (``params``) | Additional performance coun
 Property | Type | Default | Description
 --- | --- | --- | ---
 ReadOnly | ``System.Boolean`` (underlying, ``System.Nullable<System.Boolean>`` | false |
-InstanceLifetime | ``System.Diagnostics.PerformanceCounterInstanceLifetime`` | ``Process`` |
+InstanceLifetime | [``System.Diagnostics.PerformanceCounterInstanceLifetime``](http://msdn.microsoft.com/en-us/library/system.diagnostics.performancecounterinstancelifetime.aspx) | ``Process`` |
 PublishCounters | ``System.Boolean`` | true |
 ThrowPublishErrors | ``System.Boolean`` | false |
 PublishEvent | ``System.Boolean`` | true |
